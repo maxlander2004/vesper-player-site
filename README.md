@@ -1,21 +1,22 @@
 # Vesper Player — landing page
 
 A small, static landing page for **Vesper Player**, a media player for Android
-and Desktop by [maxlander2004](https://github.com/maxlander2004).
+by [maxlander2004](https://github.com/maxlander2004).
 
 It uses plain HTML, CSS and JavaScript. There is no build step and no
 framework.
 
 **Live site:** <https://maxlander2004.github.io/vesper-player-site/>
 **Repository:** <https://github.com/maxlander2004/vesper-player-site>
+**App repository:** <https://github.com/maxlander2004/vesper-player>
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The whole page: hero, features, mockups, steps, FAQ, footer |
-| `styles.css` | Dark theme, layout, phone and desktop mockups, animations |
-| `script.js` | Fade in on scroll, footer year |
+| `index.html` | The whole page: hero, app info table, about, features, requirements, install guide, illustrations, how to use, changelog, update, FAQ, footer |
+| `styles.css` | Dark theme, layout, phone mockup illustration, animations, responsive breakpoints |
+| `script.js` | Fade in on scroll, footer year, mobile side menu, back-to-top, live release data from GitHub |
 | `favicon.svg` | Placeholder icon (amber V mark). Replace it with the real app icon when it is ready |
 | `.nojekyll` | Empty file. It tells GitHub Pages to serve the files as they are |
 
@@ -61,15 +62,15 @@ All links on the page are relative, so the site works from a subfolder too.
 
 ## What to change before launch
 
-- **Download links:** both download buttons go to
-  <https://github.com/maxlander2004/vesper-player/releases>. When a desktop
-  build has a confirmed file, link "Get it for Desktop" to that file. "Get it
-  for Android" can link to `.../releases/latest/download/app-release.apk` to
-  always get the newest APK.
+- **Download links:** the page reads the latest release from the GitHub API and
+  points the download buttons at `app-release.apk`. If the API is unavailable,
+  it falls back to the releases page.
 - **Contact:** the footer uses `hello@example.com` as a placeholder. Replace it
   with a real address, or remove the link.
-- **Screenshots:** the "See it in action" section has CSS drawings, not real
-  screenshots. Replace them with real screenshots when you have them, and
-  update the captions.
+- **Screenshots:** the "See it in action" section uses CSS drawings labelled as
+  illustrations, not real screenshots. Replace them with real screenshots when
+  you have them, and update the captions.
 - **Icon:** replace `favicon.svg` with the real app icon if you want them to
   match.
+- **Desktop:** Vesper Player is Android only. No desktop download button is
+  shown. Add one only when a desktop build exists.

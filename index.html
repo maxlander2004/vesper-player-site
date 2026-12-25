@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#07080b" />
-    <title>Vesper Player — A clean media player for Android and Desktop</title>
+    <title>Vesper Player v0.2.26 — Android Media Player APK Download</title>
     <meta
       name="description"
-      content="Vesper Player is a clean, fast media player for Android and Desktop. Play streams, download videos for offline use, pick subtitles and audio language, and browse with modules."
+      content="Vesper Player is a free, open-source Android media player. Play streams, download videos for offline viewing, and choose subtitles and audio language. Download the APK from GitHub Releases."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Vesper Player — A clean media player for Android and Desktop" />
+    <meta property="og:title" content="Vesper Player v0.2.26 — Android Media Player APK Download" />
     <meta
       property="og:description"
-      content="Play streams, download for offline, choose subtitles and audio language. Made by maxlander2004."
+      content="A clean, fast media player for Android. Play streams, download for offline, choose subtitles and audio language. Free and open source."
     />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -36,15 +36,68 @@
         </a>
         <nav class="nav-links" aria-label="Main navigation">
           <a href="#features">Features</a>
-          <a href="#showcase">Screens</a>
-          <a href="#how">How it works</a>
+          <a href="#install">Install</a>
+          <a href="#howto">How to use</a>
+          <a href="#changelog">Changelog</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <a class="btn btn-small btn-primary nav-cta" href="https://github.com/maxlander2004/vesper-player/releases">
-          Download
-        </a>
+        <div class="header-actions">
+          <a
+            class="btn btn-small btn-primary nav-cta"
+            id="download-header"
+            href="https://github.com/maxlander2004/vesper-player/releases"
+            data-live="download"
+          >
+            Download
+          </a>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="side-menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
     </header>
+
+    <!-- Side menu (mobile) -->
+    <div class="side-menu" id="side-menu" aria-hidden="true">
+      <div class="side-menu-backdrop" id="side-menu-backdrop"></div>
+      <aside class="side-menu-panel" role="dialog" aria-label="Menu">
+        <div class="side-menu-head">
+          <span class="brand">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" rx="9" fill="#ffb454" />
+              <path d="M11 9.5v13l11-6.5-11-6.5Z" fill="#1a1206" />
+            </svg>
+            <span>Vesper <span class="brand-light">Player</span></span>
+          </span>
+          <button class="side-menu-close" id="side-menu-close" aria-label="Close menu">
+            &times;
+          </button>
+        </div>
+        <nav class="side-menu-links" aria-label="Mobile navigation">
+          <a href="#features">Features</a>
+          <a href="#info">App info</a>
+          <a href="#requirements">Requirements</a>
+          <a href="#install">Install</a>
+          <a href="#howto">How to use</a>
+          <a href="#changelog">Changelog</a>
+          <a href="#update">How to update</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a
+          class="btn btn-primary btn-lg side-menu-download"
+          href="https://github.com/maxlander2004/vesper-player/releases"
+          data-live="download"
+        >
+          Download Now
+        </a>
+      </aside>
+    </div>
 
     <main id="main">
       <!-- HERO -->
@@ -54,191 +107,254 @@
         <div class="container hero-inner">
           <p class="eyebrow reveal">
             <span class="dot" aria-hidden="true"></span>
-            Available on Android and Desktop
+            Available on Android
           </p>
-          <h1 class="hero-title reveal">
-            Vesper <span class="grad-text">Player</span>
-          </h1>
+          <h1 class="hero-title reveal">Vesper Player</h1>
           <p class="hero-lead reveal">
-            A clean, fast media player. Play your streams, download videos for
-            offline viewing, and choose your subtitles and audio language.
+            A clean, fast media player for Android. Play your streams, download
+            videos for offline viewing, and choose your subtitles and audio
+            language.
+          </p>
+          <p class="hero-version reveal">
+            Latest version:
+            <strong id="hero-version" data-live="version">v0.2.26</strong>
+            <span class="hero-version-sep">·</span>
+            <span id="hero-size" data-live="size">161.9 MB</span>
           </p>
           <div class="hero-actions reveal">
             <a
               class="btn btn-primary btn-lg"
+              id="download-hero"
               href="https://github.com/maxlander2004/vesper-player/releases"
+              data-live="download"
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" />
               </svg>
-              Get it for Android
-            </a>
-            <a
-              class="btn btn-ghost btn-lg"
-              href="https://github.com/maxlander2004/vesper-player/releases"
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="12" rx="2" />
-                <path d="M8 20h8M12 16v4" />
-              </svg>
-              Get it for Desktop
+              Download Now
             </a>
           </div>
           <p class="hero-note reveal">
-            Downloads are on <a href="https://github.com/maxlander2004/vesper-player/releases">GitHub Releases</a>.
+            Downloads are on
+            <a href="https://github.com/maxlander2004/vesper-player/releases">GitHub Releases</a>.
           </p>
+        </div>
+      </section>
 
-          <div class="hero-art reveal" aria-hidden="true">
-            <div class="hero-screen">
-              <div class="hs-top">
-                <span class="hs-logo"><i></i>Vesper</span>
-                <span class="hs-pill"></span>
-                <span class="hs-pill short"></span>
-              </div>
-              <div class="hs-stage">
-                <div class="hs-play"></div>
-                <div class="hs-bars">
-                  <span class="hs-progress"><i></i></span>
-                </div>
-              </div>
-              <div class="hs-row">
-                <span class="hs-card c1"></span>
-                <span class="hs-card c2"></span>
-                <span class="hs-card c3"></span>
-                <span class="hs-card c4"></span>
-                <span class="hs-card c5"></span>
-              </div>
-            </div>
+      <!-- APP INFO TABLE -->
+      <section class="section section-alt" id="info">
+        <div class="container narrow">
+          <div class="section-head reveal">
+            <p class="kicker">App info</p>
+            <h2>Vesper Player at a glance</h2>
           </div>
+          <div class="info-table reveal" role="table" aria-label="App information">
+            <div class="info-row"><span class="info-label">App Name</span><span class="info-value">Vesper Player</span></div>
+            <div class="info-row"><span class="info-label">Version</span><span class="info-value" id="info-version" data-live="version">v0.2.26</span></div>
+            <div class="info-row"><span class="info-label">Size</span><span class="info-value" id="info-size" data-live="size">161.9 MB</span></div>
+            <div class="info-row"><span class="info-label">Platform</span><span class="info-value">Android</span></div>
+            <div class="info-row"><span class="info-label">Category</span><span class="info-value">Media player</span></div>
+            <div class="info-row"><span class="info-label">Licence</span><span class="info-value">See the repository</span></div>
+            <div class="info-row"><span class="info-label">Last update</span><span class="info-value" id="info-date" data-live="date">18 Dec 2026</span></div>
+            <div class="info-row"><span class="info-label">Price</span><span class="info-value">Free and open source</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WELCOME + WHAT IS -->
+      <section class="section" id="about">
+        <div class="container narrow">
+          <p class="welcome reveal">
+            How nice would it be to have one clean player for your streams, with
+            downloads for offline viewing and your choice of subtitles and audio
+            language? That is Vesper Player.
+          </p>
+          <div class="section-head reveal" style="margin-top: 40px;">
+            <p class="kicker">What is Vesper Player?</p>
+            <h2>A player, not a library</h2>
+          </div>
+          <p class="body-text reveal">
+            Vesper Player is an open-source media player for Android. It plays
+            streams, downloads videos for offline viewing, and lets you choose
+            subtitles and audio language. It is built on Flutter and uses
+            media_kit for playback.
+          </p>
+          <p class="body-text reveal" style="margin-top: 14px;">
+            Vesper Player ships no media and hosts nothing. It is a player.
+            Source modules connect the app to third-party catalogues, and you
+            choose which modules to add. What they return, and whether you may
+            watch it where you live, is on you and on whoever published the
+            module.
+          </p>
+          <p class="body-text reveal" style="margin-top: 14px;">
+            The catalogue is
+            <a href="https://github.com/kas021/Synthetiq-Modules">kas021/Synthetiq-Modules</a>:
+            install modules, browse and search them, play, download for offline
+            use, and check for app updates.
+          </p>
         </div>
       </section>
 
       <!-- FEATURES -->
-      <section class="section" id="features">
+      <section class="section section-alt" id="features">
         <div class="container">
           <div class="section-head reveal">
             <p class="kicker">Features</p>
-            <h2>Everything you need to watch</h2>
+            <h2>What Vesper Player does</h2>
             <p class="section-lead">
-              A focused player with the tools that matter, on your phone and on
-              your computer.
+              A focused player with the tools that matter, on your phone.
             </p>
           </div>
-
           <div class="feature-grid">
             <article class="card reveal">
               <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M13 2 5 13.5h6L10 22l9-12h-6l0-8Z" />
-                </svg>
+                <svg viewBox="0 0 24 24"><path d="M13 2 5 13.5h6L10 22l9-12h-6l0-8Z" /></svg>
               </span>
-              <h3>Fast player</h3>
-              <p>
-                Built for smooth playback of HLS and DASH streams. Press play
-                and watch.
-              </p>
+              <h3>Plays streams and media</h3>
+              <p>Play HLS and DASH streams with a built-in player. No external player needed.</p>
             </article>
-
             <article class="card reveal">
               <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
-                </svg>
+                <svg viewBox="0 0 24 24"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" /></svg>
               </span>
               <h3>Offline downloads</h3>
-              <p>
-                Save videos to your device, including HLS streams, and watch
-                them later without a connection.
-              </p>
+              <p>Save videos, including HLS streams, to your device. Watch later without a connection.</p>
             </article>
-
             <article class="card reveal">
               <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <rect x="3" y="5" width="18" height="14" rx="2" />
-                  <path d="M7 15h4M15 9h3M15 12h3M7 11h2" />
-                </svg>
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M7 15h4M15 9h3M15 12h3M7 11h2" /></svg>
               </span>
-              <h3>Subtitles</h3>
-              <p>
-                Show or hide subtitles and pick the track you want when a
-                stream offers more than one.
-              </p>
+              <h3>Subtitle track choice</h3>
+              <p>Show or hide subtitles. Pick the track when a stream offers more than one.</p>
             </article>
-
             <article class="card reveal">
               <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M4 9v6h4l5 4V5L8 9H4Z" />
-                  <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" />
-                </svg>
+                <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4Z" /><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" /></svg>
               </span>
-              <h3>Audio language</h3>
-              <p>
-                Choose the audio language when a stream gives you more than one
-                option.
-              </p>
+              <h3>Audio language choice</h3>
+              <p>Choose the audio language when a stream offers more than one option.</p>
             </article>
-
             <article class="card reveal">
               <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" />
-                </svg>
+                <svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" /></svg>
               </span>
-              <h3>Modules and catalogue</h3>
-              <p>
-                Add source modules to browse a catalogue and search for titles.
-                You choose what to add.
-              </p>
+              <h3>Module system</h3>
+              <p>Add source modules to browse a catalogue and search for titles. You choose what to add.</p>
             </article>
-
             <article class="card reveal">
               <span class="icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <rect x="3" y="4" width="18" height="16" rx="3" />
-                  <path d="M3 9h18M8 4v5" />
-                </svg>
+                <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9" /><path d="M21 3v6h-6" /></svg>
               </span>
-              <h3>Clean interface</h3>
-              <p>
-                A calm, dark layout with no clutter. Pick up where you stopped
-                with resume playback.
-              </p>
+              <h3>App update check</h3>
+              <p>The app checks for new versions and helps you update.</p>
             </article>
+            <article class="card reveal">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4" /></svg>
+              </span>
+              <h3>Resume playback</h3>
+              <p>Pick up where you stopped, even after the app is closed.</p>
+            </article>
+            <article class="card reveal">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" /><path d="M3 9h18M8 4v5" /></svg>
+              </span>
+              <h3>Clean dark interface</h3>
+              <p>A calm, dark layout with no clutter.</p>
+            </article>
+            <article class="card reveal">
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" /><path d="M12 18h.01" /></svg>
+              </span>
+              <h3>Android</h3>
+              <p>Runs on Android phones and tablets. Download the APK and install it directly.</p>
+            </article>
+          </div>
+          <p class="honest-note reveal">
+            Note: Vesper Player is a player. It does not provide movies or shows.
+            Modules point at third-party sites, and you choose which to add.
+          </p>
+        </div>
+      </section>
+
+      <!-- REQUIREMENTS -->
+      <section class="section" id="requirements">
+        <div class="container narrow">
+          <div class="section-head reveal">
+            <p class="kicker">Requirements</p>
+            <h2>Requirements for installation</h2>
+          </div>
+          <ul class="req-list reveal">
+            <li>An Android phone or tablet.</li>
+            <li>Enough free storage (about 170 MB for the app, plus space for downloads).</li>
+            <li>A stable internet connection to download the APK.</li>
+            <li>The latest APK file from GitHub Releases.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- INSTALL -->
+      <section class="section section-alt" id="install">
+        <div class="container narrow">
+          <div class="section-head reveal">
+            <p class="kicker">Install</p>
+            <h2>Install Vesper Player on Android</h2>
+          </div>
+          <div class="install-steps">
+            <div class="install-step reveal">
+              <h3>Step 01: Enable "Install unknown apps"</h3>
+              <ul>
+                <li>Open <strong>Settings</strong> and go to <strong>Security</strong>.</li>
+                <li>Open <strong>Install unknown apps</strong> (or "Install unknown sources").</li>
+                <li>Pick your browser (for example Chrome) and turn on <strong>Allow from this source</strong>.</li>
+              </ul>
+              <p class="note"><strong>Note:</strong> if you use another browser, enable this option for that browser.</p>
+            </div>
+            <div class="install-step reveal">
+              <h3>Step 02: Download the Vesper Player APK</h3>
+              <ul>
+                <li>Open your browser.</li>
+                <li>Go to the GitHub Releases page.</li>
+                <li>Tap the <strong>Download</strong> button to get <code>app-release.apk</code> (about 161.9 MB).</li>
+              </ul>
+            </div>
+            <div class="install-step reveal">
+              <h3>Step 03: Install</h3>
+              <ul>
+                <li>Open your file manager or the Downloads notification.</li>
+                <li>Find <code>app-release.apk</code> in the Downloads folder.</li>
+                <li>Tap it, then tap <strong>Install</strong>.</li>
+                <li>The app installs shortly.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="hero-actions center" style="margin-top: 32px;">
+            <a class="btn btn-primary btn-lg" href="https://github.com/maxlander2004/vesper-player/releases" data-live="download">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" /></svg>
+              Download Now
+            </a>
           </div>
         </div>
       </section>
 
-      <!-- SHOWCASE -->
-      <section class="section section-alt" id="showcase">
+      <!-- ILLUSTRATION -->
+      <section class="section" id="showcase">
         <div class="container">
           <div class="section-head reveal">
             <p class="kicker">See it in action</p>
-            <h2>One app, two screens</h2>
+            <h2>One player, your phone</h2>
             <p class="section-lead">
-              The same simple player on your phone and on your desktop.
+              The screens below are illustrations, not screenshots.
             </p>
           </div>
-
           <div class="showcase-grid">
-            <!-- Phone mockup, drawn with CSS -->
             <figure class="mock-figure reveal">
               <div class="phone" role="img" aria-label="Illustration of the Vesper Player phone layout">
                 <div class="phone-notch"></div>
                 <div class="phone-screen">
-                  <div class="app-status">
-                    <span>9:41</span>
-                    <span class="status-dots"><i></i><i></i><i></i></span>
-                  </div>
-                  <div class="app-head">
-                    <span class="app-brand"><i></i>Vesper</span>
-                    <span class="app-icon"></span>
-                  </div>
-                  <div class="app-search">
-                    <span class="search-dot"></span>
-                    <span>Search titles</span>
-                  </div>
+                  <div class="app-status"><span>9:41</span><span class="status-dots"><i></i><i></i><i></i></span></div>
+                  <div class="app-head"><span class="app-brand"><i></i>Vesper</span><span class="app-icon"></span></div>
+                  <div class="app-search"><span class="search-dot"></span><span>Search titles</span></div>
                   <div class="app-hero">
                     <span class="app-badge">Continue</span>
                     <span class="app-hero-title"></span>
@@ -247,195 +363,158 @@
                     <span class="app-progress"><i></i></span>
                   </div>
                   <p class="app-label">Downloads</p>
-                  <div class="app-row">
-                    <span class="poster p1"></span>
-                    <span class="poster p2"></span>
-                    <span class="poster p3"></span>
-                    <span class="poster p4"></span>
-                  </div>
+                  <div class="app-row"><span class="poster p1"></span><span class="poster p2"></span><span class="poster p3"></span><span class="poster p4"></span></div>
                   <p class="app-label">Your catalogue</p>
-                  <div class="app-row small">
-                    <span class="poster p5"></span>
-                    <span class="poster p6"></span>
-                    <span class="poster p7"></span>
-                    <span class="poster p8"></span>
-                  </div>
-                  <div class="app-tabs">
-                    <i class="on"></i><i></i><i></i><i></i>
-                  </div>
+                  <div class="app-row small"><span class="poster p5"></span><span class="poster p6"></span><span class="poster p7"></span><span class="poster p8"></span></div>
+                  <div class="app-tabs"><i class="on"></i><i></i><i></i><i></i></div>
                 </div>
               </div>
               <figcaption>Phone layout — illustration, not a screenshot</figcaption>
             </figure>
-
-            <!-- Desktop mockup, drawn with CSS -->
-            <figure class="mock-figure reveal">
-              <div class="desktop" role="img" aria-label="Illustration of the Vesper Player desktop layout">
-                <div class="desk-bar">
-                  <span class="win-dots"><i></i><i></i><i></i></span>
-                  <span class="desk-title">Vesper Player</span>
-                  <span class="desk-spacer"></span>
-                </div>
-                <div class="desk-body">
-                  <aside class="desk-side">
-                    <span class="side-brand"><i></i>Vesper</span>
-                    <span class="side-item active"></span>
-                    <span class="side-item"></span>
-                    <span class="side-item"></span>
-                    <span class="side-item"></span>
-                    <span class="side-sep"></span>
-                    <span class="side-item short"></span>
-                    <span class="side-item short"></span>
-                  </aside>
-                  <div class="desk-main">
-                    <div class="desk-player">
-                      <span class="desk-play"></span>
-                      <div class="desk-controls">
-                        <span class="desk-progress"><i></i></span>
-                        <span class="desk-ctrl-row">
-                          <span class="ctrl"></span>
-                          <span class="ctrl"></span>
-                          <span class="ctrl wide"></span>
-                        </span>
-                      </div>
-                    </div>
-                    <div class="desk-section">
-                      <span class="desk-label"></span>
-                      <div class="desk-grid">
-                        <span class="tile t1"></span>
-                        <span class="tile t2"></span>
-                        <span class="tile t3"></span>
-                        <span class="tile t4"></span>
-                        <span class="tile t5"></span>
-                        <span class="tile t6"></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <figcaption>Desktop layout — illustration, not a screenshot</figcaption>
-            </figure>
+            <div class="showcase-text reveal">
+              <p class="body-text">
+                Vesper Player keeps a calm, dark layout. Browse your catalogue,
+                search for a title, press play, and pick your subtitle or audio
+                track. Downloads live in their own list so you can watch offline.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- HOW IT WORKS -->
-      <section class="section" id="how">
-        <div class="container">
+      <!-- HOW TO USE -->
+      <section class="section section-alt" id="howto">
+        <div class="container narrow">
           <div class="section-head reveal">
-            <p class="kicker">How it works</p>
-            <h2>Start watching in three steps</h2>
+            <p class="kicker">How to use</p>
+            <h2>How to use the app</h2>
           </div>
+          <div class="install-steps">
+            <div class="install-step reveal">
+              <h3>Step 01: Open the app</h3>
+              <p>Launch Vesper Player. The app shows before the catalogue finishes loading.</p>
+            </div>
+            <div class="install-step reveal">
+              <h3>Step 02: Add a module source</h3>
+              <p>Add a source module (a small add-on that points to a catalogue). You choose which modules to add.</p>
+            </div>
+            <div class="install-step reveal">
+              <h3>Step 03: Browse or search</h3>
+              <p>Browse the catalogue or search for a title inside the app.</p>
+            </div>
+            <div class="install-step reveal">
+              <h3>Step 04: Press play</h3>
+              <p>Pick a title and press play. Choose your subtitle or audio track.</p>
+            </div>
+            <div class="install-step reveal">
+              <h3>Step 05: Download to watch later</h3>
+              <p>Download a video to watch offline.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-          <ol class="steps">
-            <li class="step reveal">
-              <span class="step-num">1</span>
-              <h3>Download the app</h3>
-              <p>
-                Get Vesper Player for your Android phone or your computer from
-                GitHub Releases.
-              </p>
-            </li>
-            <li class="step reveal">
-              <span class="step-num">2</span>
-              <h3>Add sources</h3>
-              <p>
-                Add the source modules you want. Then browse the catalogue or
-                search for a title inside the app.
-              </p>
-            </li>
-            <li class="step reveal">
-              <span class="step-num">3</span>
-              <h3>Start watching</h3>
-              <p>
-                Press play, pick your subtitle or audio track, or download the
-                video to watch later.
-              </p>
-            </li>
+      <!-- CHANGELOG -->
+      <section class="section" id="changelog">
+        <div class="container narrow">
+          <div class="section-head reveal">
+            <p class="kicker">Changelog</p>
+            <h2>What's new in v0.2.26</h2>
+          </div>
+          <ul class="change-list reveal">
+            <li>Retry each failed HLS piece with backoff, so a timeout or a dropped connection recovers and the download resumes from the last written piece.</li>
+            <li>Try other header profiles on a 400 answer and refresh an expired link once before a download fails.</li>
+            <li>Save the player position when the app goes to the background, so an app kill does not lose the last few seconds.</li>
+            <li>Show only the bytes a download has reached in the Downloads row, with no total.</li>
+            <li>Decode download thumbnails at thumb size, so a long download list no longer holds a full poster per row in memory.</li>
+            <li>Show the app before the catalogue finishes loading, and time out slow catalogue metadata requests quickly.</li>
+            <li>Add the Vesper launcher icon: a slate play mark with a crescent and one star on a soft warm field.</li>
+            <li>Refuse a download that would not fit, with the free and needed space shown in the row error.</li>
+          </ul>
+          <p class="hero-note reveal" style="margin-top: 18px;">
+            Full list:
+            <a href="https://github.com/maxlander2004/vesper-player/blob/main/docs/CHANGELOG.md">docs/CHANGELOG.md</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- HOW TO UPDATE -->
+      <section class="section section-alt" id="update">
+        <div class="container narrow">
+          <div class="section-head reveal">
+            <p class="kicker">Update</p>
+            <h2>How to update</h2>
+          </div>
+          <p class="body-text reveal">
+            When a new version is available, the app tells you. To update:
+          </p>
+          <ol class="update-list reveal">
+            <li>Uninstall the old version, or install the new one over it.</li>
+            <li>Download the latest APK from GitHub Releases.</li>
+            <li>Open the file and install as described above.</li>
+            <li>Enjoy the new features.</li>
           </ol>
         </div>
       </section>
 
       <!-- FAQ -->
-      <section class="section section-alt" id="faq">
+      <section class="section" id="faq">
         <div class="container narrow">
           <div class="section-head reveal">
             <p class="kicker">FAQ</p>
-            <h2>Common questions</h2>
+            <h2>Frequently asked questions</h2>
           </div>
-
           <div class="faq reveal">
             <details open>
               <summary>What is Vesper Player?</summary>
-              <p>
-                Vesper Player is a media player for Android and Desktop. It
-                plays streams, downloads videos for offline viewing, and lets
-                you choose subtitles and audio language.
-              </p>
+              <p>Vesper Player is a media player for Android. It plays streams, downloads videos for offline viewing, and lets you choose subtitles and audio language.</p>
             </details>
             <details>
               <summary>Does Vesper Player provide movies or shows?</summary>
-              <p>
-                No. Vesper Player does not host or ship any media. It is a
-                player. Source modules connect the app to third-party sources,
-                and you choose which modules to add.
-              </p>
+              <p>No. Vesper Player does not host or ship any media. It is a player. Source modules connect the app to third-party sources, and you choose which modules to add.</p>
             </details>
             <details>
               <summary>What is a source module?</summary>
-              <p>
-                A module is a small add-on that tells the app where to find a
-                catalogue of titles. After you add a module, you can browse the
-                catalogue and search it from inside the app.
-              </p>
+              <p>A module is a small add-on that tells the app where to find a catalogue of titles. After you add a module, you can browse the catalogue and search it from inside the app.</p>
             </details>
             <details>
               <summary>Can I watch without internet?</summary>
-              <p>
-                Yes, for videos you download. Vesper Player saves downloads on
-                your device so you can watch them later.
-              </p>
+              <p>Yes, for videos you download. Vesper Player saves downloads on your device so you can watch them later.</p>
             </details>
             <details>
               <summary>Where do I get the latest version?</summary>
-              <p>
-                All downloads are on the
-                <a href="https://github.com/maxlander2004/vesper-player/releases">GitHub Releases page</a>.
-              </p>
+              <p>All downloads are on the <a href="https://github.com/maxlander2004/vesper-player/releases">GitHub Releases page</a>.</p>
+            </details>
+            <details>
+              <summary>Is Vesper Player safe and legal?</summary>
+              <p>It ships no media and hosts nothing. Modules point at third-party sites. What they return, and whether you may watch it where you live, is on you and on whoever published the module.</p>
+            </details>
+            <details>
+              <summary>Does it run on TV or iOS?</summary>
+              <p>No. It runs on Android phones and tablets. It does not run on Android TV, Fire TV, or iOS.</p>
+            </details>
+            <details>
+              <summary>How do I update?</summary>
+              <p>Download the new APK and install it over the old one (or uninstall first). The app also checks for updates.</p>
             </details>
           </div>
         </div>
       </section>
 
-      <!-- CLOSING CTA -->
+      <!-- CONCLUSION -->
       <section class="cta">
         <div class="container">
           <div class="cta-box reveal">
             <div class="cta-glow" aria-hidden="true"></div>
             <h2>Ready to press play?</h2>
-            <p>Vesper Player is ready for your phone and your desktop.</p>
+            <p>Vesper Player is a free, open-source Android media player. Download the APK and start watching.</p>
             <div class="hero-actions center">
-              <a
-                class="btn btn-primary btn-lg"
-                href="https://github.com/maxlander2004/vesper-player/releases"
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" />
-                </svg>
-                Get it for Android
-              </a>
-              <a
-                class="btn btn-ghost btn-lg"
-                href="https://github.com/maxlander2004/vesper-player/releases"
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="12" rx="2" />
-                  <path d="M8 20h8M12 16v4" />
-                </svg>
-                Get it for Desktop
+              <a class="btn btn-primary btn-lg" href="https://github.com/maxlander2004/vesper-player/releases" data-live="download">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" /></svg>
+                Download Now
               </a>
             </div>
-            <p class="hero-note">Available on Android and Desktop</p>
+            <p class="hero-note">Available on Android</p>
           </div>
         </div>
       </section>
@@ -452,7 +531,7 @@
             <span>Vesper <span class="brand-light">Player</span></span>
           </a>
           <p class="footer-note">
-            A clean media player for Android and Desktop, made by
+            A clean media player for Android, made by
             <a href="https://github.com/maxlander2004">maxlander2004</a>.
           </p>
         </div>
@@ -471,6 +550,9 @@
         <p>© <span id="year">2026</span> maxlander2004</p>
       </div>
     </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
 
     <script src="script.js" defer></script>
   </body>
